@@ -204,7 +204,7 @@ public class InvoiceGenerator {
   scheme (`SellerOrBuyer.electronicAddressScheme`, falling back to `EM`) instead of always `EM`. Add the invoicing
   period (`Invoice.invoicingPeriod`, BG-14 with BT-73/BT-74) and the invoice line period (`Item.invoiceLinePeriod`,
   BG-26 with BT-134/BT-135), both set via the new  `InvoicingOrInvoiceLinePeriod` (thanks to Alex Babintsev).
-  Add purchase order reference (`Invoice.buyerOrderReference`, BT-13) and VAT point date code
+  Add purchase order reference (`Invoice.purchaseOrderReference`, BT-13) and VAT point date code
   (`Invoice.vatPointDateCode`, BT-8, written as `ram:DueDateTypeCode` in every VAT breakdown, e.g. `5` for VAT on
   debits). `Invoice.leitwegId` was renamed to `buyerReference` (BT-10); `leitwegId(...)`/`getLeitwegId()` are
   deprecated.

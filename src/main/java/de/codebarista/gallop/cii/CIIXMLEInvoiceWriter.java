@@ -220,9 +220,9 @@ public class CIIXMLEInvoiceWriter {
             tradeHeader.appendChild(createReferencedDocument(
                     builder, "SellerOrderReferencedDocument", invoice.getSalesOrderReference()));
         }
-        if (GallopUtils.isNotNullOrBlank(invoice.getBuyerOrderReference())) { // BT-13
+        if (GallopUtils.isNotNullOrBlank(invoice.getPurchaseOrderReference())) { // BT-13
             tradeHeader.appendChild(createReferencedDocument(
-                    builder, "BuyerOrderReferencedDocument", invoice.getBuyerOrderReference()));
+                    builder, "BuyerOrderReferencedDocument", invoice.getPurchaseOrderReference()));
         }
 
         return tradeHeader;

@@ -51,12 +51,12 @@ public class Invoice {
     private String vatPointDateCode;
 
     /**
-     * Purchase order reference (BT-13)
+     * Purchase order reference (BT-13), also known as buyer order reference.
      * <p>
      * An identifier of a referenced purchase order, issued by the buyer. For the French public sector this is
      * e.g. the commitment number (numéro d'engagement).
      */
-    private String buyerOrderReference;
+    private String purchaseOrderReference;
 
     /**
      * Business process type (BT-23)
@@ -251,10 +251,10 @@ public class Invoice {
     }
 
     /**
-     * Sets the {@link #buyerOrderReference}
+     * Sets the {@link #purchaseOrderReference}
      */
-    public Invoice buyerOrderReference(String buyerOrderReference) {
-        this.buyerOrderReference = buyerOrderReference;
+    public Invoice purchaseOrderReference(String purchaseOrderReference) {
+        this.purchaseOrderReference = purchaseOrderReference;
         return this;
     }
 
@@ -577,10 +577,10 @@ public class Invoice {
     }
 
     /**
-     * Gets the {@link #buyerOrderReference}.
+     * Gets the {@link #purchaseOrderReference}.
      */
-    public String getBuyerOrderReference() {
-        return buyerOrderReference;
+    public String getPurchaseOrderReference() {
+        return purchaseOrderReference;
     }
 
     /**
