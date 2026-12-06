@@ -113,7 +113,7 @@
   "grandTotalAmount": 495.95,
   "duePayableAmount": 495.95,
   "salesOrderReference": "10011",
-  "buyerOrderReference": "EJ-2024-000123",
+  "purchaseOrderReference": "EJ-2024-000123",
   "vatPointDateCode": "5",
   "invoiceNotes": [
     {
